@@ -1,21 +1,36 @@
 # Cushion Crazy
 
-Turn a row of Minecraft cushions into a redstone display. Send a strength 5 pulse to a cushion and it turns red. Cut the power and it stays red. Send strength 12 and it switches to blue. A comparator can read the color back, even after the pulse ends.
+[Download on Modrinth](https://modrinth.com/mod/cushion-crazy) · Fabric · Minecraft 26.3
 
-## Installation
+I wanted to put a cushion on top of another cushion. Somehow I ended up giving my couch a working memory.
 
-Use Minecraft Java Edition **26.3**, Java 25, Fabric Loader 0.20.1 or later and [Fabric API](https://modrinth.com/mod/fabric-api) for 26.3. Put Fabric API and the Cushion Crazy mod JAR in your `mods` folder. For multiplayer, install both mods on the server and each player's client.
+## How tall is too tall?
 
-## Building with cushions
+![Stacking a rainbow tower of cushions in first person](docs/stack.gif)
 
-- Place cushions directly on top of one another. Four fit in one block. Remove the support to leave them floating, or use pistons to move them.
-- Right-click a placed cushion with dye to recolor it. Dispensers can place and dye cushions too.
-- Use a glow ink sac to keep a cushion bright in the dark. Use a brush to remove the effect.
-- Land on one, two or three stacked cushions to reduce fall damage by 50%, 75% or 90%. Four cushions absorb all fall damage.
+Right-click a cushion with another cushion. Repeat until the ceiling becomes a problem.
 
-## Redstone colors
+Four fit in one block. Break the block underneath and the whole stack stays put. Pistons can push and pull them, too, so you can finally build a sofa that leaves when someone tries to sit down.
 
-Power the cushion with a new signal strength to change its color. A signal of zero leaves the last color in place. A comparator reads the top cushion in a stack.
+**Missed the sofa?** Landing on one cushion cuts fall damage by 50%. Two cut it by 75%, three by 90%, and four absorb the lot.
+
+## My pillow just turned the lights on
+
+![A cushion turns pink and a comparator lights a redstone lamp](docs/comparator.gif)
+
+Try this. Put a comparator facing away from a brown cushion and a redstone lamp in front of the comparator. Right-click the cushion with pink dye. Congratulations, your light switch is upholstered.
+
+It works the other way around, too. Give a cushion a strength **5** pulse and it turns red. Cut the power and it stays red. Send **12** and it turns blue. Line up a few hundred and you have a screen with an absolutely terrible thread count.
+
+## One last thing before you go
+
+![A dispenser places a cushion and cycles through dye colors at night](docs/dispenser.gif)
+
+Dispensers can place cushions and dye them. Give a cushion a glow ink sac to make it bright in the dark, or use a brush to undo it when you remember you're trying to sleep.
+
+## Redstone cheat sheet
+
+A comparator reads the top cushion in a stack. Zero power leaves the color alone.
 
 | Strength | Color | Strength | Color | Strength | Color |
 | --- | --- | --- | --- | --- | --- |
@@ -26,6 +41,10 @@ Power the cushion with a new signal strength to change its color. A signal of ze
 | 5 | Red | 10 | Cyan | 15 | Pink |
 
 Use dye for brown. A brown cushion contributes no comparator signal.
+
+## Installation
+
+Use Minecraft Java Edition **26.3**, Java 25, Fabric Loader 0.20.1 or later and [Fabric API](https://modrinth.com/mod/fabric-api) for 26.3. Put Fabric API and the Cushion Crazy mod JAR in your `mods` folder. For multiplayer, install both mods on the server and each player's client.
 
 ## Building from source
 
