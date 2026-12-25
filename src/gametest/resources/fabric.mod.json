@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "cushions-fixed-test",
+	"version": "1.0.0",
+	"name": "Cushions Fixed Tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"dev.cushionsfixed.gametest.CushionsFixedGameTests"
+		]
+	},
+	"depends": {
+		"cushions-fixed": "*"
+	}
+}

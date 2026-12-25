@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "cushions-fixed",
+	"version": "${version}",
+	"name": "Cushion Crazy",
+	"description": "Stack cushions, move them with pistons and control their colors with redstone.",
+	"contact": {
+		"sources": "https://github.com/HughBone/cushion-crazy",
+		"issues": "https://github.com/HughBone/cushion-crazy/issues"
+	},
+	"authors": [
+		"HughBone"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.cushionsfixed.CushionsFixedMod"
+		],
+		"client": [
+			"dev.cushionsfixed.client.CushionsFixedClient"
+		]
+	},
+	"mixins": [
+		"cushions-fixed.mixins.json",
+		{
+			"config": "cushions-fixed.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

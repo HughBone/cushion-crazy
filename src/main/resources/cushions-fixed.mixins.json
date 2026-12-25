@@ -1,0 +1,20 @@
+{
+	"required": true,
+	"package": "dev.cushionsfixed.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"BlockAttachedEntityMixin",
+		"ComparatorBlockMixin",
+		"CushionItemMixin",
+		"CushionMixin",
+		"EntityMixin",
+		"LivingEntityMixin",
+		"PistonMovingBlockEntityMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
