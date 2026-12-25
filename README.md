@@ -1,6 +1,6 @@
 # Cushion Crazy
 
-[Download on Modrinth](https://modrinth.com/mod/cushion-crazy) · Fabric · Minecraft 26.3
+[Download on Modrinth](https://modrinth.com/mod/cushion-crazy) · Fabric · Minecraft 26.3, 26.4 and 26.4.1
 
 I wanted to put a cushion on top of another cushion. Somehow I ended up giving my couch a working memory.
 
@@ -44,10 +44,13 @@ Use dye for brown. A brown cushion contributes no comparator signal.
 
 ## Installation
 
-Use Minecraft Java Edition **26.3**, Java 25, Fabric Loader 0.20.1 or later and [Fabric API](https://modrinth.com/mod/fabric-api) for 26.3. Put Fabric API and the Cushion Crazy mod JAR in your `mods` folder. For multiplayer, install both mods on the server and each player's client.
+- **Minecraft 26.4 or 26.4.1** — use Cushion Crazy **1.0.1**.
+- **Minecraft 26.3** — keep Cushion Crazy **1.0.0**.
+
+Use Java 25, Fabric Loader 0.20.1 or later and [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version. Put Fabric API and the Cushion Crazy mod JAR in your `mods` folder. For multiplayer, install both mods on the server and each player's client.
 
 ## Building from source
 
-With JDK 25, run `./gradlew build` (Windows users can run `gradlew.bat build`). The playable file is `build/libs/cushions-fixed-1.0.0.jar`. The internal mod ID remains `cushions-fixed` for compatibility. Run `./gradlew runGametest` for the Minecraft server tests.
+With JDK 25, run `./gradlew build` (Windows users can run `gradlew.bat build`). The playable file is `build/libs/cushions-fixed-1.0.1.jar`. The internal mod ID remains `cushions-fixed` for compatibility. Run `./gradlew runGametest` for the Minecraft server tests.
 
 Released under the [MIT license](LICENSE).

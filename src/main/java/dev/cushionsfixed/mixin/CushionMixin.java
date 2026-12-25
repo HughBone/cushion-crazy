@@ -253,7 +253,7 @@ public abstract class CushionMixin extends BlockAttachedEntity implements Cushio
 				this.setYRot(nextRot);
 				this.yRotO = nextRot;
 				this.needsSync = true;
-				this.playSound(SoundEvents.WOOL_PLACE, 0.7F, 1.1F);
+				this.playSound(SoundEvents.CUSHION_PLACE, 0.7F, 1.1F);
 				this.gameEvent(GameEvent.ENTITY_INTERACT, player);
 			}
 			cir.setReturnValue(InteractionResult.SUCCESS);
